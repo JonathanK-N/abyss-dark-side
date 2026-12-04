@@ -1,0 +1,1 @@
+{"name":"abyss-dark-side","version":"1.0.0","private":true,"description":"Abyss: Dark Side — browser survival FPS prototype","scripts":{"start":"node server.js"},"engines":{"node":">=20"}}
